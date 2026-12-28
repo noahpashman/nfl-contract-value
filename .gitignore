@@ -1,0 +1,16 @@
+# RStudio / R session files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+rsconnect/
+
+# Large files rebuilt by the scripts (run 01 -> 03 -> 04)
+data/contracts.csv
+data/model_data.csv
+data/player_seasons.csv
+output/contract_grades.csv
+output/market_models.rds
+output/min_tier_by_year.csv
+output/wr_surplus_*.csv
