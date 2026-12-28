@@ -1,0 +1,33 @@
+team,team_name,conference,division,color1,color2,color3
+Cardinals,Arizona Cardinals,NFC,NFC West,#97233F,#000000,#FFB612
+Falcons,Atlanta Falcons,NFC,NFC South,#A71930,#000000,#A5ACAF
+Ravens,Baltimore Ravens,AFC,AFC North,#241773,#9E7C0C,#9E7C0C
+Bills,Buffalo Bills,AFC,AFC East,#00338D,#C60C30,#0C2E82
+Panthers,Carolina Panthers,NFC,NFC South,#0085CA,#000000,#BFC0BF
+Bears,Chicago Bears,NFC,NFC North,#0B162A,#E64100,#0B162A
+Bengals,Cincinnati Bengals,AFC,AFC North,#FB4F14,#000000,#000000
+Browns,Cleveland Browns,AFC,AFC North,#FF3C00,#311D00,#A5ACAF
+Cowboys,Dallas Cowboys,NFC,NFC East,#002244,#B0B7BC,#ACC0C6
+Broncos,Denver Broncos,AFC,AFC West,#002244,#FB4F14,#00234C
+Lions,Detroit Lions,NFC,NFC North,#0076B6,#B0B7BC,#000000
+Packers,Green Bay Packers,NFC,NFC North,#203731,#FFB612,#1C2D25
+Texans,Houston Texans,AFC,AFC South,#03202F,#A71930,#00071C
+Colts,Indianapolis Colts,AFC,AFC South,#002C5F,#A5ACAF,#013369
+Jaguars,Jacksonville Jaguars,AFC,AFC South,#006778,#000000,#9F792C
+Chiefs,Kansas City Chiefs,AFC,AFC West,#E31837,#FFB612,#000000
+Rams,Los Angeles Rams,NFC,NFC West,#003594,#FFD100,#001532
+Chargers,Los Angeles Chargers,AFC,AFC West,#007BC7,#FFC20E,#FFB612
+Raiders,Las Vegas Raiders,AFC,AFC West,#000000,#A5ACAF,#A6AEB0
+Dolphins,Miami Dolphins,AFC,AFC East,#008E97,#F58220,#005778
+Vikings,Minnesota Vikings,NFC,NFC North,#4F2683,#FFC62F,#E9BF9B
+Patriots,New England Patriots,AFC,AFC East,#002244,#C60C30,#B0B7BC
+Saints,New Orleans Saints,NFC,NFC South,#D3BC8D,#000000,#9F8958
+Giants,New York Giants,NFC,NFC East,#0B2265,#A71930,#A5ACAF
+Jets,New York Jets,AFC,AFC East,#003F2D,#000000,#000000
+Eagles,Philadelphia Eagles,NFC,NFC East,#004C54,#A5ACAF,#ACC0C6
+Steelers,Pittsburgh Steelers,AFC,AFC North,#000000,#FFB612,#C60C30
+Seahawks,Seattle Seahawks,NFC,NFC West,#002244,#69BE28,#A5ACAF
+49ers,San Francisco 49ers,NFC,NFC West,#AA0000,#B3995D,#000000
+Buccaneers,Tampa Bay Buccaneers,NFC,NFC South,#A71930,#322F2B,#000000
+Titans,Tennessee Titans,AFC,AFC South,#4495D2,#D50A0A,#D50A0A
+Commanders,Washington Commanders,NFC,NFC East,#5A1414,#FFB612,#000000
